@@ -1,0 +1,45 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1097' height='369' viewBox='0 0 1097 369' role='img'>
+<defs><marker id='a' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto-start-reverse'><path d='M0,0 L10,5 L0,10 z' fill='#8a8984'/></marker></defs>
+<rect width='1097' height='369' rx='12' fill='#fcfcfb' stroke='#e6e5e1'/>
+<text x='24' y='38' font-family='Segoe UI, -apple-system, Helvetica, Arial, sans-serif' font-size='18' font-weight='600' fill='#0b0b0b'>patch_paradox package</text>
+<rect x='24' y='70' width='189' height='105' rx='10' fill='#f0efec' stroke='#b4b2a9' stroke-width='1.5'/>
+<text x='118.5' y='94' font-family='Segoe UI, -apple-system, Helvetica, Arial, sans-serif' font-size='13.5' font-weight='600' fill='#0b0b0b' text-anchor='middle'>Scenario JSON</text>
+<text x='118.5' y='116' font-family='Segoe UI, -apple-system, Helvetica, Arial, sans-serif' font-size='11.5' fill='#52514e' text-anchor='middle'>base document,</text>
+<text x='118.5' y='133' font-family='Segoe UI, -apple-system, Helvetica, Arial, sans-serif' font-size='11.5' fill='#52514e' text-anchor='middle'>≤7 patches, deps,</text>
+<text x='118.5' y='150' font-family='Segoe UI, -apple-system, Helvetica, Arial, sans-serif' font-size='11.5' fill='#52514e' text-anchor='middle'>invariants</text>
+<rect x='239' y='70' width='189' height='105' rx='10' fill='#e3eefb' stroke='#2a78d6' stroke-width='1.5'/>
+<text x='333.5' y='94' font-family='Segoe UI, -apple-system, Helvetica, Arial, sans-serif' font-size='13.5' font-weight='600' fill='#0b0b0b' text-anchor='middle'>config.py</text>
+<text x='333.5' y='116' font-family='Segoe UI, -apple-system, Helvetica, Arial, sans-serif' font-size='11.5' fill='#52514e' text-anchor='middle'>strict schema</text>
+<text x='333.5' y='133' font-family='Segoe UI, -apple-system, Helvetica, Arial, sans-serif' font-size='11.5' fill='#52514e' text-anchor='middle'>dependency DAG check</text>
+<line x1='215' y1='122.5' x2='236' y2='122.5' stroke='#8a8984' stroke-width='1.6' marker-end='url(#a)'/>
+<rect x='454' y='70' width='189' height='105' rx='10' fill='#e3eefb' stroke='#2a78d6' stroke-width='1.5'/>
+<text x='548.5' y='94' font-family='Segoe UI, -apple-system, Helvetica, Arial, sans-serif' font-size='13.5' font-weight='600' fill='#0b0b0b' text-anchor='middle'>pointer.py + patch.py</text>
+<text x='548.5' y='116' font-family='Segoe UI, -apple-system, Helvetica, Arial, sans-serif' font-size='11.5' fill='#52514e' text-anchor='middle'>RFC 6901/6902 subset</text>
+<text x='548.5' y='133' font-family='Segoe UI, -apple-system, Helvetica, Arial, sans-serif' font-size='11.5' fill='#52514e' text-anchor='middle'>transactional apply</text>
+<text x='548.5' y='150' font-family='Segoe UI, -apple-system, Helvetica, Arial, sans-serif' font-size='11.5' fill='#52514e' text-anchor='middle'>structured failures</text>
+<line x1='430' y1='122.5' x2='451' y2='122.5' stroke='#8a8984' stroke-width='1.6' marker-end='url(#a)'/>
+<rect x='669' y='70' width='189' height='105' rx='10' fill='#e3eefb' stroke='#2a78d6' stroke-width='1.5'/>
+<text x='763.5' y='94' font-family='Segoe UI, -apple-system, Helvetica, Arial, sans-serif' font-size='13.5' font-weight='600' fill='#0b0b0b' text-anchor='middle'>search.py</text>
+<text x='763.5' y='116' font-family='Segoe UI, -apple-system, Helvetica, Arial, sans-serif' font-size='11.5' fill='#52514e' text-anchor='middle'>every legal order of</text>
+<text x='763.5' y='133' font-family='Segoe UI, -apple-system, Helvetica, Arial, sans-serif' font-size='11.5' fill='#52514e' text-anchor='middle'>every subset</text>
+<text x='763.5' y='150' font-family='Segoe UI, -apple-system, Helvetica, Arial, sans-serif' font-size='11.5' fill='#52514e' text-anchor='middle'>clusters · minimal sets</text>
+<line x1='645' y1='122.5' x2='666' y2='122.5' stroke='#8a8984' stroke-width='1.6' marker-end='url(#a)'/>
+<rect x='884' y='70' width='189' height='105' rx='10' fill='#e6f5ee' stroke='#1baf7a' stroke-width='1.5'/>
+<text x='978.5' y='94' font-family='Segoe UI, -apple-system, Helvetica, Arial, sans-serif' font-size='13.5' font-weight='600' fill='#0b0b0b' text-anchor='middle'>reports.py</text>
+<text x='978.5' y='116' font-family='Segoe UI, -apple-system, Helvetica, Arial, sans-serif' font-size='11.5' fill='#52514e' text-anchor='middle'>text · JSON · CSV</text>
+<text x='978.5' y='133' font-family='Segoe UI, -apple-system, Helvetica, Arial, sans-serif' font-size='11.5' fill='#52514e' text-anchor='middle'>HTML · Graphviz DOT</text>
+<line x1='860' y1='122.5' x2='881' y2='122.5' stroke='#8a8984' stroke-width='1.6' marker-end='url(#a)'/>
+<rect x='669.0' y='215' width='189' height='88' rx='10' fill='#fdf1e6' stroke='#eb6834' stroke-width='1.5'/>
+<text x='763.5' y='239' font-family='Segoe UI, -apple-system, Helvetica, Arial, sans-serif' font-size='13.5' font-weight='600' fill='#0b0b0b' text-anchor='middle'>invariants.py</text>
+<text x='763.5' y='261' font-family='Segoe UI, -apple-system, Helvetica, Arial, sans-serif' font-size='11.5' fill='#52514e' text-anchor='middle'>exists · equals</text>
+<text x='763.5' y='278' font-family='Segoe UI, -apple-system, Helvetica, Arial, sans-serif' font-size='11.5' fill='#52514e' text-anchor='middle'>int_range · type</text>
+<path d='M763.5,178 V197 H763.5 V212' fill='none' stroke='#8a8984' stroke-width='1.6' stroke-dasharray='4 3' marker-end='url(#a)'/>
+<rect x='24' y='337' width='14' height='12' rx='3' fill='#f0efec' stroke='#b4b2a9'/>
+<text x='44' y='347' font-family='Segoe UI, -apple-system, Helvetica, Arial, sans-serif' font-size='11.5' fill='#52514e'>input</text>
+<rect x='99' y='337' width='14' height='12' rx='3' fill='#e3eefb' stroke='#2a78d6'/>
+<text x='119' y='347' font-family='Segoe UI, -apple-system, Helvetica, Arial, sans-serif' font-size='11.5' fill='#52514e'>core module</text>
+<rect x='216' y='337' width='14' height='12' rx='3' fill='#e6f5ee' stroke='#1baf7a'/>
+<text x='236' y='347' font-family='Segoe UI, -apple-system, Helvetica, Arial, sans-serif' font-size='11.5' fill='#52514e'>output</text>
+<rect x='298' y='337' width='14' height='12' rx='3' fill='#fdf1e6' stroke='#eb6834'/>
+<text x='318' y='347' font-family='Segoe UI, -apple-system, Helvetica, Arial, sans-serif' font-size='11.5' fill='#52514e'>auxiliary path</text>
+</svg>

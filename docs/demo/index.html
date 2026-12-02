@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Patch Paradox report</title></head><body><main><h1>Patch Paradox report</h1><p>Scenario: <code>timeout</code>; mode: audit.</p><table><caption>Outcome clusters</caption><thead><tr><th scope="col">Cluster</th><th scope="col">Count</th><th scope="col">First order</th><th scope="col">Status</th><th scope="col">Details</th></tr></thead><tbody><tr><td>O1</td><td>3</td><td>A → B → C</td><td>success</td><td>timeout_min</td></tr><tr><td>O2</td><td>3</td><td>B → A → C</td><td>success</td><td>none</td></tr></tbody></table><section><h2>Witnesses</h2><ul><li>A → B → C (success)</li><li>B → A → C (success)</li></ul></section><details><summary>Full JSON report</summary><pre>{
+  &quot;base_violations&quot;: [],
+  &quot;clusters&quot;: [
+    {
+      &quot;count&quot;: 3,
+      &quot;first_order&quot;: [
+        &quot;A&quot;,
+        &quot;B&quot;,
+        &quot;C&quot;
+      ],
+      &quot;id&quot;: &quot;O1&quot;,
+      &quot;outcome&quot;: {
+        &quot;document&quot;: {
+          &quot;logging&quot;: true,
+          &quot;retries&quot;: 3,
+          &quot;timeout&quot;: 10
+        },
+        &quot;status&quot;: &quot;success&quot;,
+        &quot;violations&quot;: [
+          &quot;timeout_min&quot;
+        ]
+      }
+    },
+    {
+      &quot;count&quot;: 3,
+      &quot;first_order&quot;: [
+        &quot;B&quot;,
+        &quot;A&quot;,
+        &quot;C&quot;
+      ],
+      &quot;id&quot;: &quot;O2&quot;,
+      &quot;outcome&quot;: {
+        &quot;document&quot;: {
+          &quot;logging&quot;: true,
+          &quot;retries&quot;: 3,
+          &quot;timeout&quot;: 60
+        },
+        &quot;status&quot;: &quot;success&quot;,
+        &quot;violations&quot;: []
+      }
+    }
+  ],
+  &quot;failure_count&quot;: 0,
+  &quot;minimal_sets&quot;: [
+    {
+      &quot;ids&quot;: [
+        &quot;A&quot;,
+        &quot;B&quot;
+      ],
+      &quot;order_count&quot;: 2,
+      &quot;witnesses&quot;: [
+        {
+          &quot;order&quot;: [
+            &quot;A&quot;,
+            &quot;B&quot;
+          ],
+          &quot;outcome&quot;: {
+            &quot;document&quot;: {
+              &quot;logging&quot;: false,
+              &quot;retries&quot;: 3,
+              &quot;timeout&quot;: 10
+            },
+            &quot;status&quot;: &quot;success&quot;,
+            &quot;violations&quot;: [
+              &quot;timeout_min&quot;
+            ]
+          }
+        },
+        {
+          &quot;order&quot;: [
+            &quot;B&quot;,
+            &quot;A&quot;
+          ],
+          &quot;outcome&quot;: {
+            &quot;document&quot;: {
+              &quot;logging&quot;: false,
+              &quot;retries&quot;: 3,
+              &quot;timeout&quot;: 60
+            },
+            &quot;status&quot;: &quot;success&quot;,
+            &quot;violations&quot;: []
+          }
+        }
+      ]
+    }
+  ],
+  &quot;mode&quot;: &quot;audit&quot;,
+  &quot;order_count&quot;: 6,
+  &quot;order_sensitive&quot;: true,
+  &quot;pairs&quot;: [
+    {
+      &quot;ids&quot;: [
+        &quot;A&quot;,
+        &quot;B&quot;
+      ],
+      &quot;order_count&quot;: 2,
+      &quot;order_sensitive&quot;: true,
+      &quot;witnesses&quot;: [
+        {
+          &quot;order&quot;: [
+            &quot;A&quot;,
+            &quot;B&quot;
+          ],
+          &quot;outcome&quot;: {
+            &quot;document&quot;: {
+              &quot;logging&quot;: false,
+              &quot;retries&quot;: 3,
+              &quot;timeout&quot;: 10
+            },
+            &quot;status&quot;: &quot;success&quot;,
+            &quot;violations&quot;: [
+              &quot;timeout_min&quot;
+            ]
+          }
+        },
+        {
+          &quot;order&quot;: [
+            &quot;B&quot;,
+            &quot;A&quot;
+          ],
+          &quot;outcome&quot;: {
+            &quot;document&quot;: {
+              &quot;logging&quot;: false,
+              &quot;retries&quot;: 3,
+              &quot;timeout&quot;: 60
+            },
+            &quot;status&quot;: &quot;success&quot;,
+            &quot;violations&quot;: []
+          }
+        }
+      ]
+    },
+    {
+      &quot;ids&quot;: [
+        &quot;A&quot;,
+        &quot;C&quot;
+      ],
+      &quot;order_count&quot;: 2,
+      &quot;order_sensitive&quot;: false,
+      &quot;witnesses&quot;: []
+    },
+    {
+      &quot;ids&quot;: [
+        &quot;B&quot;,
+        &quot;C&quot;
+      ],
+      &quot;order_count&quot;: 2,
+      &quot;order_sensitive&quot;: false,
+      &quot;witnesses&quot;: []
+    }
+  ],
+  &quot;patch_ids&quot;: [
+    &quot;A&quot;,
+    &quot;B&quot;,
+    &quot;C&quot;
+  ],
+  &quot;required_precedence&quot;: [
+    [
+      &quot;B&quot;,
+      &quot;A&quot;
+    ]
+  ],
+  &quot;safe&quot;: false,
+  &quot;scenario&quot;: &quot;timeout&quot;,
+  &quot;schema_version&quot;: 1,
+  &quot;success_count&quot;: 6,
+  &quot;valid_count&quot;: 3,
+  &quot;witnesses&quot;: [
+    {
+      &quot;order&quot;: [
+        &quot;A&quot;,
+        &quot;B&quot;,
+        &quot;C&quot;
+      ],
+      &quot;outcome&quot;: {
+        &quot;document&quot;: {
+          &quot;logging&quot;: true,
+          &quot;retries&quot;: 3,
+          &quot;timeout&quot;: 10
+        },
+        &quot;status&quot;: &quot;success&quot;,
+        &quot;violations&quot;: [
+          &quot;timeout_min&quot;
+        ]
+      }
+    },
+    {
+      &quot;order&quot;: [
+        &quot;B&quot;,
+        &quot;A&quot;,
+        &quot;C&quot;
+      ],
+      &quot;outcome&quot;: {
+        &quot;document&quot;: {
+          &quot;logging&quot;: true,
+          &quot;retries&quot;: 3,
+          &quot;timeout&quot;: 60
+        },
+        &quot;status&quot;: &quot;success&quot;,
+        &quot;violations&quot;: []
+      }
+    }
+  ]
+}</pre></details></main></body></html>

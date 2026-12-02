@@ -1,0 +1,72 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='820' height='330' viewBox='0 0 820 330' role='img'>
+<rect width='820' height='330' rx='12' fill='#fcfcfb' stroke='#e6e5e1'/>
+<text x='24.0' y='36.0' font-family='Segoe UI, -apple-system, Helvetica, Arial, sans-serif' font-size='19' fill='#0b0b0b' text-anchor='start' font-weight='600'>Every legal order of the timeout batch</text>
+<text x='24.0' y='58.0' font-family='Segoe UI, -apple-system, Helvetica, Arial, sans-serif' font-size='13' fill='#52514e' text-anchor='start' font-weight='400'>6 orders → 2 distinct final documents; minimal sensitive set {A, B}; valid only when B runs before A</text>
+<text x='24.0' y='314.0' font-family='Cascadia Mono, Consolas, monospace' font-size='11' fill='#8a8984' text-anchor='start' font-weight='400'>Source: python -m patch_paradox audit examples/timeout.json --format json</text>
+<rect x='40' y='92' width='34' height='26' rx='5' fill='#ffffff' stroke='#8a8984'/>
+<text x='57.0' y='110.0' font-family='Segoe UI, -apple-system, Helvetica, Arial, sans-serif' font-size='13' fill='#0b0b0b' text-anchor='middle' font-weight='600'>A</text>
+<text x='84.0' y='110.0' font-family='Segoe UI, -apple-system, Helvetica, Arial, sans-serif' font-size='13' fill='#8a8984' text-anchor='middle' font-weight='400'>→</text>
+<rect x='94' y='92' width='34' height='26' rx='5' fill='#ffffff' stroke='#8a8984'/>
+<text x='111.0' y='110.0' font-family='Segoe UI, -apple-system, Helvetica, Arial, sans-serif' font-size='13' fill='#0b0b0b' text-anchor='middle' font-weight='600'>B</text>
+<text x='138.0' y='110.0' font-family='Segoe UI, -apple-system, Helvetica, Arial, sans-serif' font-size='13' fill='#8a8984' text-anchor='middle' font-weight='400'>→</text>
+<rect x='148' y='92' width='34' height='26' rx='5' fill='#ffffff' stroke='#8a8984'/>
+<text x='165.0' y='110.0' font-family='Segoe UI, -apple-system, Helvetica, Arial, sans-serif' font-size='13' fill='#0b0b0b' text-anchor='middle' font-weight='600'>C</text>
+<text x='220.0' y='110.0' font-family='Cascadia Mono, Consolas, monospace' font-size='13' fill='#0b0b0b' text-anchor='start' font-weight='400'>timeout = 10</text>
+<rect x='370' y='95' width='2' height='20' fill='#e34948'/>
+<text x='380.0' y='110.0' font-family='Segoe UI, -apple-system, Helvetica, Arial, sans-serif' font-size='13' fill='#e34948' text-anchor='start' font-weight='600'>✗ violates timeout_min</text>
+<rect x='40' y='128' width='34' height='26' rx='5' fill='#ffffff' stroke='#8a8984'/>
+<text x='57.0' y='146.0' font-family='Segoe UI, -apple-system, Helvetica, Arial, sans-serif' font-size='13' fill='#0b0b0b' text-anchor='middle' font-weight='600'>A</text>
+<text x='84.0' y='146.0' font-family='Segoe UI, -apple-system, Helvetica, Arial, sans-serif' font-size='13' fill='#8a8984' text-anchor='middle' font-weight='400'>→</text>
+<rect x='94' y='128' width='34' height='26' rx='5' fill='#ffffff' stroke='#8a8984'/>
+<text x='111.0' y='146.0' font-family='Segoe UI, -apple-system, Helvetica, Arial, sans-serif' font-size='13' fill='#0b0b0b' text-anchor='middle' font-weight='600'>C</text>
+<text x='138.0' y='146.0' font-family='Segoe UI, -apple-system, Helvetica, Arial, sans-serif' font-size='13' fill='#8a8984' text-anchor='middle' font-weight='400'>→</text>
+<rect x='148' y='128' width='34' height='26' rx='5' fill='#ffffff' stroke='#8a8984'/>
+<text x='165.0' y='146.0' font-family='Segoe UI, -apple-system, Helvetica, Arial, sans-serif' font-size='13' fill='#0b0b0b' text-anchor='middle' font-weight='600'>B</text>
+<text x='220.0' y='146.0' font-family='Cascadia Mono, Consolas, monospace' font-size='13' fill='#0b0b0b' text-anchor='start' font-weight='400'>timeout = 10</text>
+<rect x='370' y='131' width='2' height='20' fill='#e34948'/>
+<text x='380.0' y='146.0' font-family='Segoe UI, -apple-system, Helvetica, Arial, sans-serif' font-size='13' fill='#e34948' text-anchor='start' font-weight='600'>✗ violates timeout_min</text>
+<rect x='40' y='164' width='34' height='26' rx='5' fill='#ffffff' stroke='#8a8984'/>
+<text x='57.0' y='182.0' font-family='Segoe UI, -apple-system, Helvetica, Arial, sans-serif' font-size='13' fill='#0b0b0b' text-anchor='middle' font-weight='600'>B</text>
+<text x='84.0' y='182.0' font-family='Segoe UI, -apple-system, Helvetica, Arial, sans-serif' font-size='13' fill='#8a8984' text-anchor='middle' font-weight='400'>→</text>
+<rect x='94' y='164' width='34' height='26' rx='5' fill='#ffffff' stroke='#8a8984'/>
+<text x='111.0' y='182.0' font-family='Segoe UI, -apple-system, Helvetica, Arial, sans-serif' font-size='13' fill='#0b0b0b' text-anchor='middle' font-weight='600'>A</text>
+<text x='138.0' y='182.0' font-family='Segoe UI, -apple-system, Helvetica, Arial, sans-serif' font-size='13' fill='#8a8984' text-anchor='middle' font-weight='400'>→</text>
+<rect x='148' y='164' width='34' height='26' rx='5' fill='#ffffff' stroke='#8a8984'/>
+<text x='165.0' y='182.0' font-family='Segoe UI, -apple-system, Helvetica, Arial, sans-serif' font-size='13' fill='#0b0b0b' text-anchor='middle' font-weight='600'>C</text>
+<text x='220.0' y='182.0' font-family='Cascadia Mono, Consolas, monospace' font-size='13' fill='#0b0b0b' text-anchor='start' font-weight='400'>timeout = 60</text>
+<rect x='370' y='167' width='2' height='20' fill='#0ca30c'/>
+<text x='380.0' y='182.0' font-family='Segoe UI, -apple-system, Helvetica, Arial, sans-serif' font-size='13' fill='#0ca30c' text-anchor='start' font-weight='600'>✓ valid</text>
+<rect x='40' y='200' width='34' height='26' rx='5' fill='#ffffff' stroke='#8a8984'/>
+<text x='57.0' y='218.0' font-family='Segoe UI, -apple-system, Helvetica, Arial, sans-serif' font-size='13' fill='#0b0b0b' text-anchor='middle' font-weight='600'>B</text>
+<text x='84.0' y='218.0' font-family='Segoe UI, -apple-system, Helvetica, Arial, sans-serif' font-size='13' fill='#8a8984' text-anchor='middle' font-weight='400'>→</text>
+<rect x='94' y='200' width='34' height='26' rx='5' fill='#ffffff' stroke='#8a8984'/>
+<text x='111.0' y='218.0' font-family='Segoe UI, -apple-system, Helvetica, Arial, sans-serif' font-size='13' fill='#0b0b0b' text-anchor='middle' font-weight='600'>C</text>
+<text x='138.0' y='218.0' font-family='Segoe UI, -apple-system, Helvetica, Arial, sans-serif' font-size='13' fill='#8a8984' text-anchor='middle' font-weight='400'>→</text>
+<rect x='148' y='200' width='34' height='26' rx='5' fill='#ffffff' stroke='#8a8984'/>
+<text x='165.0' y='218.0' font-family='Segoe UI, -apple-system, Helvetica, Arial, sans-serif' font-size='13' fill='#0b0b0b' text-anchor='middle' font-weight='600'>A</text>
+<text x='220.0' y='218.0' font-family='Cascadia Mono, Consolas, monospace' font-size='13' fill='#0b0b0b' text-anchor='start' font-weight='400'>timeout = 60</text>
+<rect x='370' y='203' width='2' height='20' fill='#0ca30c'/>
+<text x='380.0' y='218.0' font-family='Segoe UI, -apple-system, Helvetica, Arial, sans-serif' font-size='13' fill='#0ca30c' text-anchor='start' font-weight='600'>✓ valid</text>
+<rect x='40' y='236' width='34' height='26' rx='5' fill='#ffffff' stroke='#8a8984'/>
+<text x='57.0' y='254.0' font-family='Segoe UI, -apple-system, Helvetica, Arial, sans-serif' font-size='13' fill='#0b0b0b' text-anchor='middle' font-weight='600'>C</text>
+<text x='84.0' y='254.0' font-family='Segoe UI, -apple-system, Helvetica, Arial, sans-serif' font-size='13' fill='#8a8984' text-anchor='middle' font-weight='400'>→</text>
+<rect x='94' y='236' width='34' height='26' rx='5' fill='#ffffff' stroke='#8a8984'/>
+<text x='111.0' y='254.0' font-family='Segoe UI, -apple-system, Helvetica, Arial, sans-serif' font-size='13' fill='#0b0b0b' text-anchor='middle' font-weight='600'>A</text>
+<text x='138.0' y='254.0' font-family='Segoe UI, -apple-system, Helvetica, Arial, sans-serif' font-size='13' fill='#8a8984' text-anchor='middle' font-weight='400'>→</text>
+<rect x='148' y='236' width='34' height='26' rx='5' fill='#ffffff' stroke='#8a8984'/>
+<text x='165.0' y='254.0' font-family='Segoe UI, -apple-system, Helvetica, Arial, sans-serif' font-size='13' fill='#0b0b0b' text-anchor='middle' font-weight='600'>B</text>
+<text x='220.0' y='254.0' font-family='Cascadia Mono, Consolas, monospace' font-size='13' fill='#0b0b0b' text-anchor='start' font-weight='400'>timeout = 10</text>
+<rect x='370' y='239' width='2' height='20' fill='#e34948'/>
+<text x='380.0' y='254.0' font-family='Segoe UI, -apple-system, Helvetica, Arial, sans-serif' font-size='13' fill='#e34948' text-anchor='start' font-weight='600'>✗ violates timeout_min</text>
+<rect x='40' y='272' width='34' height='26' rx='5' fill='#ffffff' stroke='#8a8984'/>
+<text x='57.0' y='290.0' font-family='Segoe UI, -apple-system, Helvetica, Arial, sans-serif' font-size='13' fill='#0b0b0b' text-anchor='middle' font-weight='600'>C</text>
+<text x='84.0' y='290.0' font-family='Segoe UI, -apple-system, Helvetica, Arial, sans-serif' font-size='13' fill='#8a8984' text-anchor='middle' font-weight='400'>→</text>
+<rect x='94' y='272' width='34' height='26' rx='5' fill='#ffffff' stroke='#8a8984'/>
+<text x='111.0' y='290.0' font-family='Segoe UI, -apple-system, Helvetica, Arial, sans-serif' font-size='13' fill='#0b0b0b' text-anchor='middle' font-weight='600'>B</text>
+<text x='138.0' y='290.0' font-family='Segoe UI, -apple-system, Helvetica, Arial, sans-serif' font-size='13' fill='#8a8984' text-anchor='middle' font-weight='400'>→</text>
+<rect x='148' y='272' width='34' height='26' rx='5' fill='#ffffff' stroke='#8a8984'/>
+<text x='165.0' y='290.0' font-family='Segoe UI, -apple-system, Helvetica, Arial, sans-serif' font-size='13' fill='#0b0b0b' text-anchor='middle' font-weight='600'>A</text>
+<text x='220.0' y='290.0' font-family='Cascadia Mono, Consolas, monospace' font-size='13' fill='#0b0b0b' text-anchor='start' font-weight='400'>timeout = 60</text>
+<rect x='370' y='275' width='2' height='20' fill='#0ca30c'/>
+<text x='380.0' y='290.0' font-family='Segoe UI, -apple-system, Helvetica, Arial, sans-serif' font-size='13' fill='#0ca30c' text-anchor='start' font-weight='600'>✓ valid</text>
+</svg>
