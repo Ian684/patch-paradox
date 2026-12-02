@@ -1,0 +1,1 @@
+"""Patch Paradox acceptance tests."""

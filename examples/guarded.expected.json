@@ -1,0 +1,165 @@
+{
+  "base_violations": [],
+  "clusters": [
+    {
+      "count": 1,
+      "first_order": [
+        "A",
+        "B"
+      ],
+      "id": "O1",
+      "outcome": {
+        "error": {
+          "code": "TEST_FAILED",
+          "operation": 1,
+          "patch": "B"
+        },
+        "status": "failure"
+      }
+    },
+    {
+      "count": 1,
+      "first_order": [
+        "B",
+        "A"
+      ],
+      "id": "O2",
+      "outcome": {
+        "document": {
+          "x": 1,
+          "y": 9
+        },
+        "status": "success",
+        "violations": []
+      }
+    }
+  ],
+  "failure_count": 1,
+  "minimal_sets": [
+    {
+      "ids": [
+        "A",
+        "B"
+      ],
+      "order_count": 2,
+      "witnesses": [
+        {
+          "order": [
+            "A",
+            "B"
+          ],
+          "outcome": {
+            "error": {
+              "code": "TEST_FAILED",
+              "operation": 1,
+              "patch": "B"
+            },
+            "status": "failure"
+          }
+        },
+        {
+          "order": [
+            "B",
+            "A"
+          ],
+          "outcome": {
+            "document": {
+              "x": 1,
+              "y": 9
+            },
+            "status": "success",
+            "violations": []
+          }
+        }
+      ]
+    }
+  ],
+  "mode": "audit",
+  "order_count": 2,
+  "order_sensitive": true,
+  "pairs": [
+    {
+      "ids": [
+        "A",
+        "B"
+      ],
+      "order_count": 2,
+      "order_sensitive": true,
+      "witnesses": [
+        {
+          "order": [
+            "A",
+            "B"
+          ],
+          "outcome": {
+            "error": {
+              "code": "TEST_FAILED",
+              "operation": 1,
+              "patch": "B"
+            },
+            "status": "failure"
+          }
+        },
+        {
+          "order": [
+            "B",
+            "A"
+          ],
+          "outcome": {
+            "document": {
+              "x": 1,
+              "y": 9
+            },
+            "status": "success",
+            "violations": []
+          }
+        }
+      ]
+    }
+  ],
+  "patch_ids": [
+    "A",
+    "B"
+  ],
+  "required_precedence": [
+    [
+      "B",
+      "A"
+    ]
+  ],
+  "safe": false,
+  "scenario": "guarded",
+  "schema_version": 1,
+  "success_count": 1,
+  "valid_count": 1,
+  "witnesses": [
+    {
+      "order": [
+        "A",
+        "B"
+      ],
+      "outcome": {
+        "error": {
+          "code": "TEST_FAILED",
+          "operation": 1,
+          "patch": "B"
+        },
+        "status": "failure"
+      }
+    },
+    {
+      "order": [
+        "B",
+        "A"
+      ],
+      "outcome": {
+        "document": {
+          "x": 1,
+          "y": 9
+        },
+        "status": "success",
+        "violations": []
+      }
+    }
+  ]
+}

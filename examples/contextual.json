@@ -1,0 +1,42 @@
+{
+  "dependencies": [],
+  "document": {
+    "x": 0,
+    "y": 0
+  },
+  "id": "contextual",
+  "invariants": [],
+  "patches": [
+    {
+      "id": "A",
+      "ops": [
+        {
+          "op": "replace",
+          "path": "/x",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "ops": [
+        {
+          "from": "/x",
+          "op": "copy",
+          "path": "/y"
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "ops": [
+        {
+          "op": "replace",
+          "path": "/y",
+          "value": 0
+        }
+      ]
+    }
+  ],
+  "schema_version": 1
+}

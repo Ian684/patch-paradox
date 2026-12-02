@@ -1,0 +1,1 @@
+Read AGENTS.md completely before editing. Its embedded specification and acceptance catalogue are normative. Use one working branch and one PR, zero external dependencies, no release, no local computer or other repositories. Preserve fixtures, run tests and document actual CI results. Configure repository metadata and merged branch cleanup only with existing permissions.
