@@ -1,0 +1,52 @@
+{
+  "base_violations": [],
+  "clusters": [
+    {
+      "count": 1,
+      "first_order": [
+        "B",
+        "A"
+      ],
+      "id": "O1",
+      "outcome": {
+        "document": {
+          "timeout": 60
+        },
+        "status": "success",
+        "violations": []
+      }
+    }
+  ],
+  "failure_count": 0,
+  "minimal_sets": [],
+  "mode": "audit",
+  "order_count": 1,
+  "order_sensitive": false,
+  "pairs": [
+    {
+      "ids": [
+        "A",
+        "B"
+      ],
+      "order_count": 1,
+      "order_sensitive": false,
+      "witnesses": []
+    }
+  ],
+  "patch_ids": [
+    "A",
+    "B"
+  ],
+  "required_precedence": [
+    [
+      "B",
+      "A"
+    ]
+  ],
+  "safe": true,
+  "scenario": "dependency",
+  "schema_version": 1,
+  "success_count": 1,
+  "valid_count": 1,
+  "witnesses": []
+}

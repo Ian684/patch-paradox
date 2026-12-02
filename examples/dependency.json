@@ -1,0 +1,36 @@
+{
+  "dependencies": [
+    [
+      "B",
+      "A"
+    ]
+  ],
+  "document": {
+    "timeout": 30
+  },
+  "id": "dependency",
+  "invariants": [],
+  "patches": [
+    {
+      "id": "A",
+      "ops": [
+        {
+          "op": "replace",
+          "path": "/timeout",
+          "value": 60
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "ops": [
+        {
+          "op": "replace",
+          "path": "/timeout",
+          "value": 10
+        }
+      ]
+    }
+  ],
+  "schema_version": 1
+}

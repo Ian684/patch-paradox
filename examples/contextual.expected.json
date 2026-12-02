@@ -1,0 +1,183 @@
+{
+  "base_violations": [],
+  "clusters": [
+    {
+      "count": 4,
+      "first_order": [
+        "A",
+        "B",
+        "C"
+      ],
+      "id": "O1",
+      "outcome": {
+        "document": {
+          "x": 1,
+          "y": 0
+        },
+        "status": "success",
+        "violations": []
+      }
+    },
+    {
+      "count": 2,
+      "first_order": [
+        "A",
+        "C",
+        "B"
+      ],
+      "id": "O2",
+      "outcome": {
+        "document": {
+          "x": 1,
+          "y": 1
+        },
+        "status": "success",
+        "violations": []
+      }
+    }
+  ],
+  "failure_count": 0,
+  "minimal_sets": [
+    {
+      "ids": [
+        "A",
+        "B"
+      ],
+      "order_count": 2,
+      "witnesses": [
+        {
+          "order": [
+            "A",
+            "B"
+          ],
+          "outcome": {
+            "document": {
+              "x": 1,
+              "y": 1
+            },
+            "status": "success",
+            "violations": []
+          }
+        },
+        {
+          "order": [
+            "B",
+            "A"
+          ],
+          "outcome": {
+            "document": {
+              "x": 1,
+              "y": 0
+            },
+            "status": "success",
+            "violations": []
+          }
+        }
+      ]
+    }
+  ],
+  "mode": "audit",
+  "order_count": 6,
+  "order_sensitive": true,
+  "pairs": [
+    {
+      "ids": [
+        "A",
+        "B"
+      ],
+      "order_count": 2,
+      "order_sensitive": true,
+      "witnesses": [
+        {
+          "order": [
+            "A",
+            "B"
+          ],
+          "outcome": {
+            "document": {
+              "x": 1,
+              "y": 1
+            },
+            "status": "success",
+            "violations": []
+          }
+        },
+        {
+          "order": [
+            "B",
+            "A"
+          ],
+          "outcome": {
+            "document": {
+              "x": 1,
+              "y": 0
+            },
+            "status": "success",
+            "violations": []
+          }
+        }
+      ]
+    },
+    {
+      "ids": [
+        "A",
+        "C"
+      ],
+      "order_count": 2,
+      "order_sensitive": false,
+      "witnesses": []
+    },
+    {
+      "ids": [
+        "B",
+        "C"
+      ],
+      "order_count": 2,
+      "order_sensitive": false,
+      "witnesses": []
+    }
+  ],
+  "patch_ids": [
+    "A",
+    "B",
+    "C"
+  ],
+  "required_precedence": [],
+  "safe": false,
+  "scenario": "contextual",
+  "schema_version": 1,
+  "success_count": 6,
+  "valid_count": 6,
+  "witnesses": [
+    {
+      "order": [
+        "A",
+        "B",
+        "C"
+      ],
+      "outcome": {
+        "document": {
+          "x": 1,
+          "y": 0
+        },
+        "status": "success",
+        "violations": []
+      }
+    },
+    {
+      "order": [
+        "A",
+        "C",
+        "B"
+      ],
+      "outcome": {
+        "document": {
+          "x": 1,
+          "y": 1
+        },
+        "status": "success",
+        "violations": []
+      }
+    }
+  ]
+}

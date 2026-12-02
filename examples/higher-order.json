@@ -1,0 +1,53 @@
+{
+  "dependencies": [],
+  "document": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "id": "higher-order",
+  "invariants": [],
+  "patches": [
+    {
+      "id": "A",
+      "ops": [
+        {
+          "op": "replace",
+          "path": "/x",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "ops": [
+        {
+          "from": "/y",
+          "op": "copy",
+          "path": "/x"
+        },
+        {
+          "op": "replace",
+          "path": "/z",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "ops": [
+        {
+          "from": "/z",
+          "op": "copy",
+          "path": "/x"
+        },
+        {
+          "op": "replace",
+          "path": "/y",
+          "value": 1
+        }
+      ]
+    }
+  ],
+  "schema_version": 1
+}

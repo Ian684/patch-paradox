@@ -1,0 +1,176 @@
+{
+  "base_violations": [],
+  "clusters": [
+    {
+      "count": 1,
+      "first_order": [
+        "A",
+        "B"
+      ],
+      "id": "O1",
+      "outcome": {
+        "document": {
+          "servers": [
+            "B",
+            "Modified"
+          ]
+        },
+        "status": "success",
+        "violations": []
+      }
+    },
+    {
+      "count": 1,
+      "first_order": [
+        "B",
+        "A"
+      ],
+      "id": "O2",
+      "outcome": {
+        "document": {
+          "servers": [
+            "Modified",
+            "C"
+          ]
+        },
+        "status": "success",
+        "violations": []
+      }
+    }
+  ],
+  "failure_count": 0,
+  "minimal_sets": [
+    {
+      "ids": [
+        "A",
+        "B"
+      ],
+      "order_count": 2,
+      "witnesses": [
+        {
+          "order": [
+            "A",
+            "B"
+          ],
+          "outcome": {
+            "document": {
+              "servers": [
+                "B",
+                "Modified"
+              ]
+            },
+            "status": "success",
+            "violations": []
+          }
+        },
+        {
+          "order": [
+            "B",
+            "A"
+          ],
+          "outcome": {
+            "document": {
+              "servers": [
+                "Modified",
+                "C"
+              ]
+            },
+            "status": "success",
+            "violations": []
+          }
+        }
+      ]
+    }
+  ],
+  "mode": "audit",
+  "order_count": 2,
+  "order_sensitive": true,
+  "pairs": [
+    {
+      "ids": [
+        "A",
+        "B"
+      ],
+      "order_count": 2,
+      "order_sensitive": true,
+      "witnesses": [
+        {
+          "order": [
+            "A",
+            "B"
+          ],
+          "outcome": {
+            "document": {
+              "servers": [
+                "B",
+                "Modified"
+              ]
+            },
+            "status": "success",
+            "violations": []
+          }
+        },
+        {
+          "order": [
+            "B",
+            "A"
+          ],
+          "outcome": {
+            "document": {
+              "servers": [
+                "Modified",
+                "C"
+              ]
+            },
+            "status": "success",
+            "violations": []
+          }
+        }
+      ]
+    }
+  ],
+  "patch_ids": [
+    "A",
+    "B"
+  ],
+  "required_precedence": [],
+  "safe": false,
+  "scenario": "array-shift",
+  "schema_version": 1,
+  "success_count": 2,
+  "valid_count": 2,
+  "witnesses": [
+    {
+      "order": [
+        "A",
+        "B"
+      ],
+      "outcome": {
+        "document": {
+          "servers": [
+            "B",
+            "Modified"
+          ]
+        },
+        "status": "success",
+        "violations": []
+      }
+    },
+    {
+      "order": [
+        "B",
+        "A"
+      ],
+      "outcome": {
+        "document": {
+          "servers": [
+            "Modified",
+            "C"
+          ]
+        },
+        "status": "success",
+        "violations": []
+      }
+    }
+  ]
+}
